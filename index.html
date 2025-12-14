@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Login</title>
+</head>
+<body 
+     style="display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column; background: url('nube.jpg') no-repeat center center; background-size: cover;">
+    <!-- Aquí va tu contenido -->
+    <h1>Login</h1>
+    <br>
+    <!-- FORMULARIO DE LOGIN -->
+    <form>
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" placeholder="Nombre..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA6ElEQVR4AaSSOw4BYRSFPTZAJBQUCiqJ6BQkNBoqlUIltqGVsBMrUIgQiYJKLEViAb47cWduZuZnhJzPPXPn5EzmkUn9+ftU0KN786bLjJWrYEr6CJM3J+YYInIVLEmmQSW5lR7YKSfssfqcGjOLxvvWVXDwE4HZBTZwroIZkT2otpg5ROQqeJAcQAPqMIInROQqaJHsg9x3hSm+yYwoXCBXu5C6gbxGy53dGargyxaU2V6hDS51OCEXKDA92YI1mzx8U4nAAjzZAnlQ3jLB31AztiDu49FceNZ0YQvk001KNq5Adz/NFwAAAP//25qEBgAAAAZJREFUAwBDYxghuyBhwwAAAABJRU5ErkJggg=="/>
+        <br><br>
+
+        <label for="password_login">Contraseña:</label>
+        <input type="password" id="password_login" name="password_login" placeholder="Contraseña..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2klEQVR4AdyTzwoBURTGDzuyUJbKlsTGC/AKlt6EElKy8Ryy8gRKXsCTiKUdft+4U3e4RpOd6fudc+ae0zf/7uTtxyPNYID3xtEnB/XJYMn0GrqOLXkEbwoZ1JgawgSqDhkuqCuQUMig5SZW5JtDdY66AwmFDEpu4uqy0lkBypDQq0GDbhOkHsGHU1OvriLGN9CtH2lMQdoTfDi1mZlpRheiNPMN5F6IVtNDkXYbIvkG0ULW8GcGlwzPf4pn/XewY3EOhy+M6evzkpKf8c6K9oC/eUK1/glGn3oAAAD//5NyNMgAAAAGSURBVAMAn28jIeIKcb4AAAAASUVORK5CYII="/>
+        <br><br>
+
+        <label for="recordarme">Recuérdame</label>
+        <input type="checkbox" id="recordarme" name="recordarme" />
+        <br><br>
+
+        <a target="_blank" href="https://www.bing.com/search?q=olvide+mi+contraseña">¿Olvidaste tu contraseña?</a>
+        <br><br>
+
+        <input type="submit" value="Login" style="width:300px; height:60px;">
+        <br><br>
+
+        <span>No tienes una cuenta? </span>
+        <a target="_blank" href="https://www.bing.com/search?q=crearme+una+cuenta">Regístrate</a>
+    </form>
+    <br>
+    <br>
+    <h2>Registrarse</h2>
+    <br>
+
+    <!-- FORMULARIO DE REGISTRO -->
+    <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA6ElEQVR4AaSSOw4BYRSFPTZAJBQUCiqJ6BQkNBoqlUIltqGVsBMrUIgQiYJKLEViAb47cWduZuZnhJzPPXPn5EzmkUn9+ftU0KN786bLjJWrYEr6CJM3J+YYInIVLEmmQSW5lR7YKSfssfqcGjOLxvvWVXDwE4HZBTZwroIZkT2otpg5ROQqeJAcQAPqMIInROQqaJHsg9x3hSm+yYwoXCBXu5C6gbxGy53dGargyxaU2V6hDS51OCEXKDA92YI1mzx8U4nAAjzZAnlQ3jLB31AztiDu49FceNZ0YQvk001KNq5Adz/NFwAAAP//25qEBgAAAAZJREFUAwBDYxghuyBhwwAAAABJRU5ErkJggg=="/>
+        <br><br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Apellido..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA6ElEQVR4AaSSOw4BYRSFPTZAJBQUCiqJ6BQkNBoqlUIltqGVsBMrUIgQiYJKLEViAb47cWduZuZnhJzPPXPn5EzmkUn9+ftU0KN786bLjJWrYEr6CJM3J+YYInIVLEmmQSW5lR7YKSfssfqcGjOLxvvWVXDwE4HZBTZwroIZkT2otpg5ROQqeJAcQAPqMIInROQqaJHsg9x3hSm+yYwoXCBXu5C6gbxGy53dGargyxaU2V6hDS51OCEXKDA92YI1mzx8U4nAAjzZAnlQ3jLB31AztiDu49FceNZ0YQvk001KNq5Adz/NFwAAAP//25qEBgAAAAZJREFUAwBDYxghuyBhwwAAAABJRU5ErkJggg=="/>
+        <br><br>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@dominio.com" />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABB0lEQVR4AayRu2oCURCGTdKkCMljhEC6pEkgJAHx8io2VlrYCIJvYWttIyI2aiFe0E7ExxA7BS/ff2AOrggevPB/Z3Zm/5kdd+9jV/5uNuCBRT7gLxB51ROzDYo0jqEdiLwFvH7AK8kARnBOQwx9eAc/QNcLji/IwwqOtaaQA3mWRCf7C3dkKahDFTS9RzRpuzcS3WsSk6Aev8GWgpTmmMEv/EAWMvAN/zCHBEiuxzawqBsvHBVoQQ0a0AXVnokm1+MOKjs4VpyCttFTtQ1pRK7HBliMOEie4BFOKfIOThmCavZkrRrUcGCa6toGlEg+QW86BHnL+P1n3JBMoBOIvOrxA+i7THsAAAD//7JjEHkAAAAGSURBVAMAgeY6ISco2AUAAAAASUVORK5CYII="/>
+        <br><br>
+
+        <label for="password_registro">Contraseña:</label>
+        <input type="password" id="password_registro" name="password_registro" placeholder="Contraseña..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2klEQVR4AdyTzwoBURTGDzuyUJbKlsTGC/AKlt6EElKy8Ryy8gRKXsCTiKUdft+4U3e4RpOd6fudc+ae0zf/7uTtxyPNYID3xtEnB/XJYMn0GrqOLXkEbwoZ1JgawgSqDhkuqCuQUMig5SZW5JtDdY66AwmFDEpu4uqy0lkBypDQq0GDbhOkHsGHU1OvriLGN9CtH2lMQdoTfDi1mZlpRheiNPMN5F6IVtNDkXYbIvkG0ULW8GcGlwzPf4pn/XewY3EOhy+M6evzkpKf8c6K9oC/eUK1/glGn3oAAAD//5NyNMgAAAAGSURBVAMAn28jIeIKcb4AAAAASUVORK5CYII="/>
+        <br><br>
+
+        <label for="password_confirmacion">Confirmar contraseña:</label>
+        <input type="password" id="password_confirmacion" name="password_confirmacion" placeholder="Repite tu contraseña..." />
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2klEQVR4AdyTzwoBURTGDzuyUJbKlsTGC/AKlt6EElKy8Ryy8gRKXsCTiKUdft+4U3e4RpOd6fudc+ae0zf/7uTtxyPNYID3xtEnB/XJYMn0GrqOLXkEbwoZ1JgawgSqDhkuqCuQUMig5SZW5JtDdY66AwmFDEpu4uqy0lkBypDQq0GDbhOkHsGHU1OvriLGN9CtH2lMQdoTfDi1mZlpRheiNPMN5F6IVtNDkXYbIvkG0ULW8GcGlwzPf4pn/XewY3EOhy+M6evzkpKf8c6K9oC/eUK1/glGn3oAAAD//5NyNMgAAAAGSURBVAMAn28jIeIKcb4AAAAASUVORK5CYII="/>
+        <br><br>
+
+        <input type="submit" value="Registrarse" style="width:300px; height:60px;">
+        <br><br><br><br><br><br>
+        <label for="usuario">Dsent all rights reserved 2025 © </label>
+        <br>
+        <label for="usuario">Contact us:</label>
+        <a target="_blank" href="https://mail.google.com"> tuh.davis@gmail.com</a>
+    </form>
+</body>
+</html>
